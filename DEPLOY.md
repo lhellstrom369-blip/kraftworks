@@ -22,12 +22,12 @@ GitHub will show you commands. Use these instead:
 
 ```bash
 cd ~/kraftworks
-git remote add origin https://github.com/YOUR_USERNAME/kraftworks.git
+git remote add origin https://github.com/lhellstrom369-blip/kraftworks.git
 git branch -M main
 git push -u origin main
 ```
 
-Replace `YOUR_USERNAME` with your actual GitHub username.
+Replace `lhellstrom369-blip` with your actual GitHub username.
 
 ## Step 2: Deploy to Railway
 
